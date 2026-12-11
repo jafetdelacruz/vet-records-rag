@@ -1,0 +1,15 @@
+[project]
+name = "vet-records-rag"
+version = "0.1.0"
+description = "Ask questions about a veterinary patient's record and get answers with citations (hybrid-search RAG)."
+readme = "README.md"
+authors = [{ name = "Jafet de la Cruz" }]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+vet-records-rag = "vet_records_rag:main"
+
+[build-system]
+requires = ["uv_build>=0.11.15,<0.12.0"]
+build-backend = "uv_build"
